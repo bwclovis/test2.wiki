@@ -16,6 +16,7 @@ All assets should be placed in the Media Library. Current folder structure is ye
 
 ### 3.2	ADDING ASSETS TO THE PAGE:
 _This is using a stylesheet as an example._
+
 1.	Go to the stylesheet in Media Library you wish to add.
 2.	At the top you will see Item ID (will look something like {}).
 3.	Remove the curly brackets and dashes.
