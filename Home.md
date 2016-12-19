@@ -12,7 +12,7 @@ the area you will find yourself in most is “Page Information”. Here there ar
 * Show XPBar – Always left checked.
 * Spanish Page URL – Link to translate page, usually follows prepending the normal url with ‘es’.
 * Stylesheets- This is the place to Link your stylesheets and include styles. For more info go to [[adding assets to the page| adding assets]] section.
-* Scripts – Place to link script files and page scripts. For more info go to [[adding assets to the page| adding assets]] section.
+* Scripts – Place to link script files and page scripts. For more info go to [[adding assets to the page| assets]] section.
 * Mobile URL – Used for pages that have separate mobile pages.
 
 ### 1.2 TOOL BAR:
