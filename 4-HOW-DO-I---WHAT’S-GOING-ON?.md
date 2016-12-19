@@ -1,0 +1,24 @@
+## 4 HOW DO I / WHAT’S GOING ON?
+NGBF pages are full of quirks, gotchas and other inconstancies. Here’s some we’ve found and ways around.
+
+### 4.1 I NEED TO MAKE A CHANGE TO AN ALREADY CREATED STYLE SHEET, HOW DO I?
+
+1.	First find the stylesheet, this can be a little bit of a pain since it SHOULD be referenced by GUID. Best bet is to inspect element and find the stylesheet that way in the styles tab.
+2.	Once you find the stylesheet in Media library, click on edit, download, and save.
+3.	Do whatever work needs to be done and back in Sitecore click detach, and then attach your new one.
+4.	Once the Stylesheet icon appears again in the media window, under edit select submit.
+5.	After it has been submitted, select the drop down arrow under edit and select approve.
+
+
+**WARNING** – Changes to stylesheets have no work flow and do not need to be published. This means if you edit a stylesheet and reattach it, once you submit and approve they are LIVE.
+
+### 4.2 I HAD TO MAKE A CHANGE TO A JAVASCRIPT FILE BUT THE CHANGE ISN’T SHOWING, WHAT’S GOING ON.
+Javascript files currently are not versioned, so this usually shouldn’t be an issue, but if it is:
+
+1.	Click on Edit.	
+2.	On the right hand side of the Content tab, you will see a little number with a dropdown arrow, click on it.
+3.	Click on Add Version.
+4.	Under Edit, select check in.
+5.	To verify, open your page in a browser and check the script, you should see an update under v=.
+
+
