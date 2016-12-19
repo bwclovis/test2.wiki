@@ -1,1 +1,1 @@
- [[Skinny Banner| skinny banner]]
+ [Skinny Banner](https://github.com/bwclovis/test2/tree/master/skinny%20banner)
