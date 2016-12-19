@@ -1,1 +1,1 @@
- [Skinny Banner](https://github.com/)
+ [[Skinny Banner| skinny banner]]
