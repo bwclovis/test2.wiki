@@ -27,3 +27,7 @@ You will want to make the background url follow this format: /~/Media/%GUID-OF-I
 ### 4.4	THERE’S THIS HUGE WHITESPACE AT THE BOTTOM OF THE PAGE, WHAT’S GOING ON
 If you’re creating a page from scratch you’ll probably see this. Most of the time the issue is with CluDiv,overlay-localize,and overlay-login, which areat the bottom of the page. Adding a style to hide that is usually best bet. There could be other overlays causing this as well, but they are all located there.
 
+### 4.5	I NEED TO EDIT A COMPONENT ON AN ALREADY CREATED PAGE, BUT THERE’S NO MARKUP, ONLY A FILE REFERENCE, WHAT’S GOING ON
+This falls into whats known as a shared component, even though its not. All these can be found under Content > Modules> HTML Content, and then the path will point you the rest of the way.
+
+### 
