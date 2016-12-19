@@ -21,4 +21,9 @@ Javascript files currently are not versioned, so this usually shouldn’t be an 
 4.	Under Edit, select check in.
 5.	To verify, open your page in a browser and check the script, you should see an update under v=.
 
+### 4.3 I NEED TO ADD A BACKGROUND IMAGE TO MY CSS, HOW DO I 
+You will want to make the background url follow this format: /~/Media/%GUID-OF-IMAGE%.ashx
+
+### 4.4	THERE’S THIS HUGE WHITESPACE AT THE BOTTOM OF THE PAGE, WHAT’S GOING ON
+If you’re creating a page from scratch you’ll probably see this. Most of the time the issue is with CluDiv,overlay-localize,and overlay-login, which areat the bottom of the page. Adding a style to hide that is usually best bet. There could be other overlays causing this as well, but they are all located there.
 
