@@ -35,3 +35,6 @@ Presentation details ( pre Sitecore 8) have a couple of pitfalls. First any edit
 
 ### 4.7	I NEED TO UPDATE AN EXISTING PAGE BUT CAN’T SEEM TO LOCATE IT, HOW DO I?
 There are several ways of locating a page in Sitecore. First you could use the search functionality,but the results can be mixed at best. The best way to locate a page is to go to System > Aliases and look for the page there ( it will have the same name as the URL of the page itself). Once there you can find the path to the page under 'Linked item".
+
+### 4.8	I FOUND MY ISSUE, BUT IT’S IN A GLOBAL (BATCH) STYLESHEET AND IT NEEDS TO BE FIXED, HOW DO I?
+This will have to be handled at the page level. Inside the stylesheet block, create a style tag and add it in there. Batch can only be done by a backend team. 
