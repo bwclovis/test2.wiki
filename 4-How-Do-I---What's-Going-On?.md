@@ -1,4 +1,4 @@
-## 4 HOW DO I / WHAT’S GOING ON?
+## 4 How Do I / What's Going On?
 NGBF pages are full of quirks, gotchas and other inconstancies. Here’s some we’ve found and ways around.
 
 ### 4.1 I NEED TO MAKE A CHANGE TO AN ALREADY CREATED STYLE SHEET, HOW DO I?
@@ -28,6 +28,7 @@ You will want to make the background url follow this format: /~/Media/%GUID-OF-I
 If you’re creating a page from scratch you’ll probably see this. Most of the time the issue is with CluDiv,overlay-localize,and overlay-login, which are at the bottom of the page. Adding a style to hide that is usually best bet. There could be other overlays causing this as well, but they are all located there.
 
 ### 4.5	I NEED TO EDIT A COMPONENT ON AN ALREADY CREATED PAGE, BUT THERE’S NO MARKUP, ONLY A FILE REFERENCE, WHAT’S GOING ON
-This falls into whats known as a shared component, even though its not. All these can be found under Content > Modules> HTML Content, and then the path will point you the rest of the way.
+This falls into what's known as a shared component, even though its not. All these can be found under Content > Modules> HTML Content, and then the path will point you the rest of the way.
 
-### 
+### 4.6	I ADDED A NEW COMPONENT IN PRESENTATION DETAILS TO A PAGE AND IT LOOKS GOOD IN PREVIEW, BUT IN PRODUCTION ANOTHER OLDER COMPONENT IS THERE DUPLICATED, WHAT’S GOING ON?
+Presentation details ( pre sitecore 8) have a couple of pitfalls. First any edits on on currently in production will go live without a publish. This means if you remove one, it will be removed in production. If you add a new one, sitecore will see a presentation detail has been added, but since its new and has never been published, it will just add a duplicate of the one above it. Best bet is to create these on a test page and add them when the page is ready to go live. 
